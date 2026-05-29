@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NYC Taxi Trip Analytics
 
 ## Project Overview
@@ -182,7 +183,7 @@ NYC_Taxi_Analytics/
 
 - Data Cleaning
 - Data Preprocessing
-- Feature Engineering
+- Feature Engineeri
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Business Intelligence
