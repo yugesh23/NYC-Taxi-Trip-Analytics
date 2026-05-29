@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NYC Taxi Trip Analytics
 
 ## Project Overview
