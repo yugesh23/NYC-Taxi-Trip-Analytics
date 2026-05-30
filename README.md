@@ -182,7 +182,7 @@ NYC_Taxi_Analytics/
 
 - Data Cleaning
 - Data Preprocessing
-- Feature Engineeri
+- Feature Engineering
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Business Intelligence
